@@ -62,7 +62,7 @@
 <!-- ======================= الشريط العلوي ======================= -->
 <header class="sticky top-0 z-40 backdrop-blur-xl" style="background:color-mix(in srgb, var(--mc-bg) 88%, transparent); border-bottom:1px solid var(--mc-border)">
   <div class="px-3 lg:px-5">
-    <div class="flex items-center gap-2 lg:gap-4 h-14 lg:h-16">
+    <div class="flex items-center gap-2 lg:gap-3 h-14 lg:h-16">
 
       <button id="sidebarToggle" class="mc-btn !px-2.5 lg:hidden" aria-label="إظهار/إخفاء القائمة">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
@@ -78,6 +78,14 @@
           <div class="text-[9px] tracking-[0.28em] mc-faint font-semibold">MANTIQCODE</div>
         </div>
       </a>
+
+      <!-- توقيع المطور -->
+      <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold shrink-0 border transition-all"
+           style="background:color-mix(in srgb, #10B981 10%, var(--mc-panel-2)); border-color:rgba(16,185,129,.35)">
+        <span class="w-1.5 h-1.5 rounded-full bg-brand-soft animate-pulse"></span>
+        <span class="mc-faint hidden sm:inline">بواسطة</span>
+        <span class="mc-gradient-text font-mono tracking-tight">Amal Zmoo</span>
+      </div>
 
       <div class="hidden md:flex items-center gap-1 p-1 rounded-xl border mc-panel-2 mc-border">
         <button class="mc-tab" data-lang="python">Python</button>
