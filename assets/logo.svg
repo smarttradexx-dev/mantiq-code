@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="مَنطِق كود">
+  <defs>
+    <linearGradient id="mcBrand" x1="6" y1="4" x2="42" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="0.55" stop-color="#10B981"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="mcBg" x1="4" y1="2" x2="44" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16243D"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <radialGradient id="mcGlow" cx="24" cy="24" r="13" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="13.5" fill="url(#mcBg)" stroke="url(#mcBrand)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <circle cx="24" cy="24" r="13" fill="url(#mcGlow)"/>
+  <path d="M18.2 17.5 11.5 24l6.7 6.5" fill="none" stroke="url(#mcBrand)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29.8 17.5 36.5 24l-6.7 6.5" fill="none" stroke="url(#mcBrand)" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="24" cy="24" r="5.4" fill="url(#mcBrand)"/>
+  <circle cx="24" cy="24" r="2.1" fill="#0B1220" opacity="0.85"/>
+  <path d="M24 13.4v2.6M24 32v2.6M13.4 24h2.6M32 24h2.6" stroke="url(#mcBrand)" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+</svg>

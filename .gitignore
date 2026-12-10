@@ -1,0 +1,11 @@
+node_modules/
+shots/
+.DS_Store
+*.log
+.archon/
+.plugin-cache/
+.mavis/
+.home/
+MantiqCode.zip
+*.pyc
+__pycache__/

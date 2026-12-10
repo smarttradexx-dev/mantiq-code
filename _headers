@@ -1,0 +1,15 @@
+# Cloudflare Pages — ترويسات التخزين المؤقت
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+*/
+
+/data/*
+  Cache-Control: public, max-age=300, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=604800, immutable
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
